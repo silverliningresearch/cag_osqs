@@ -6733,6 +6733,58 @@
         "Quota": 2,
         "Year": "2026",
         "Month": "10_11"
+    },
+    {
+        "quota_id": "Royal Cathay\u2666TERMINAL 1\u2666Airside\u2666#02-K19B\u2666CCD",
+        "Com ID": 527,
+        "Category": "Shops",
+        "Terminal": "TERMINAL 1",
+        "AL": "Airside Shops",
+        "Cluster": 54,
+        "Name": "Royal Cathay",
+        "Number": "#02-K19B",
+        "Quota": 2,
+        "Year": "2026",
+        "Month": "10_11"
+    },
+    {
+        "quota_id": "The Singlapa Room\u2666TERMINAL 1\u2666Airside\u2666#02-K43\u2666SV",
+        "Com ID": 528,
+        "Category": "Shops",
+        "Terminal": "TERMINAL 1",
+        "AL": "Airside Shops",
+        "Cluster": 54,
+        "Name": "The Singlapa Room",
+        "Number": "#02-K43",
+        "Quota": 2,
+        "Year": "2026",
+        "Month": "10_11"
+    },
+    {
+        "quota_id": "Yutopia\u2666TERMINAL 3\u2666Airside\u2666#02-57\u2666CT",
+        "Com ID": 529,
+        "Category": "Shops",
+        "Terminal": "TERMINAL 3",
+        "AL": "Airside Shops",
+        "Cluster": 54,
+        "Name": "Yutopia",
+        "Number": "#02-57",
+        "Quota": 2,
+        "Year": "2026",
+        "Month": "10_11"
+    },
+    {
+        "quota_id": "Encik Tan\u2666TERMINAL 4\u2666Airside\u2666#02-35\u2666FBA",
+        "Com ID": 530,
+        "Category": "F&B",
+        "Terminal": "TERMINAL 4",
+        "AL": "Airside F&B",
+        "Cluster": 54,
+        "Name": "Encik Tan",
+        "Number": "#02-35",
+        "Quota": 2,
+        "Year": "2026",
+        "Month": "10_11"
     }
 ]    
 
